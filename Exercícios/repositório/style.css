@@ -1,0 +1,46 @@
+body{
+
+    background-color: rgba(65, 9, 168, 0.205);
+    main{
+        background-color: rgb(194, 194, 236);
+        box-shadow: 1px 1px 2px rgba(121, 93, 187, 0.466);
+        margin:20px 50px;
+        border-radius: 10px;
+        padding: 10px
+        
+        
+    }
+
+    
+
+    outline{
+
+        color:lightcoral;
+
+    }
+
+    h1{
+        background-color: aliceblue;
+        box-shadow: inset 1px 1px 1px rgba(56, 39, 83, 0.555) ;
+        text-align: center;
+        border-radius: 100px;
+        
+    }
+
+ h2{
+
+    background-color: rgba(97, 95, 189, 0.589);
+    box-shadow: inset 1px 1px 1px rgba(62, 20, 139, 0.541);
+    text-align: center;
+    border-radius: 100px;
+ }
+
+ hr{
+    
+    background-color: aliceblue;
+    height: 100%;
+ }
+
+ 
+    
+}

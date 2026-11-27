@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repositório</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+            h2#principal{
+                background-color: lightslategray;
+                height: 200px;
+                width: 200px;
+                text-align: center;
+                border-width: 30px;
+                border-color: aqua;
+                border-style: solid;
+                padding-bottom: 10px;
+                padding-left: 10px;
+                padding-right: 10px;
+                padding-top: 10px;
+
+            }
+        }
+
+    </style>
+</head>
+<body>
+   <main>
+       <h1>Tags em HTML</h1>
+       <h2>Repositório de tags</h2>
+        <ul>
+            <li><abbr title="p">Parágrafo</abbr></li>
+            <br>
+            <li><abbr title="h1">Título</abbr></li>
+            <br>
+            <li><abbr title="img mas a imagem tem que estar na mesma pasta do site">Imagens</abbr></li>
+            <br>
+            <li><abbr title="code">Código-fonte</abbr></li>
+            <br>
+            <li><abbr title="ol">Listas numeradas</abbr></li>
+            <br>
+            <li><abbr title="ul">Listas com demarcação</abbr></li>
+            <br>
+            <li><abbr title="abbr">Colocar explicação na palavra</abbr></li>
+            <br>
+            <li><abbr title="pre">Tudo que for colocado nesse espaço vai ficar exatamente igual</abbr></li>
+            <br>
+            <li><abbr title="q">Citação</abbr></li>
+            <br>
+            <li><abbr title="blockquote">Citação mas ele desloca um pouo para o lado</abbr></li>
+            <br>
+            <li><abbr title="del">Corta texto</abbr></li>
+            <br>
+            <li><abbr title="ins">Sublinha</abbr></li>
+            <br>
+            <li><abbr title="sup">Expoente: ex 2 <sup>20</sup>
+            </abbr></li>
+            <br>
+            <li><abbr title="sub">Letra pequena: ex H<sub>2</sub>O</abbr></li>
+            <br>
+            <li><abbr title="mark style background-color: cor em ingles ou escolhe na palheta de cores ">Marca texto ex: <mark style="background-color: aqua;">haja luz</mark></abbr></li>
+            <br>
+            <li><abbr title="[ a ] importante lembrar de colocar o target=blanck dentro do sinal de maior junto com o a para abrie o link em outra aba, mas se for link interno para a segunda página n precisa">Para levar para a segunda página do seu site ou para um link externo.  </abbr></li>
+        </ul>
+       </main>
+        <br>
+        <hr>
+        <main>
+            <h1>imagem dinâmica no site de acordo com o tamanho da aba </h1>
+            <pre>
+                <code>
+                    <br>
+                    abre picture
+                         source media="(max-width: 750px)" srcset="imagens/imagem-p.png" type="image/png">
+                         source media="(max-width: 1050px)" srcset="imagens/imagem-m.png" type="image/png">
+                         img src="imagens/imagem-g.png" alt="imagem fleíxivel">
+                    fecha picture
+                </code>
+            </pre>
+            <p>A ordem importa ou seja comece o código pela imagem menor e no final coloque a maior assim o site se adapta ao tamanho da aba. </p>
+            <p>É legal usar o gimp para dimensionar a imagem tanto para telefones, tablets ou omputadores, tem q ir testando de acordo com o que você quer no projeto, mas com o tempo você acaba gravando o tamanho para se daptar a ideia ideia.</p>
+        </main>
+        <br>
+        <hr>
+        <main>
+            <h1>Adicionar audio</h1>
+                   
+                   <pre>
+            <code>
+            audio src="audio/musica.mp3" controls autoplay /audio
+            </code>
+                   </pre>
+                   
+                   <h2>Se quiser colocar um audio que se adapta ao navegador que o usuário está usando então use este </h2>
+                   
+                   <pre>
+            <code>
+            abre audio preload="metadata" autoplay controls
+                    source src="audio/musica.mp3" type="audio/mpeg"
+                    source src="audio/musica.ogg" type="audio/ogg"
+                    source src="audio/musica.wav" type="audio/wav"
+                p seu navegador não é capaz de reproduzir audio
+            fecha audio
+            </code>
+                   </pre>
+                   <p>Muito importante sempre tentar usar o mp3 pois é o mais utilizado enqunto o wav é o maisn pesado o que pode gerar dificuldae de carregar o site </p>
+        </main>
+       <br>
+       <hr>
+        <main>
+            <h1>Hospedando vídeos de forma interna</h1>
+            <pre>
+                <code>
+                    video controls scr="arquivo do vídeos que está salvo dentro do seu pc na pasta do html" <mark style="background-color: aqua;">width="200"</mark>
+                </code>
+            </pre>
+            <p>A parte marcada é o tamanho do vídeo dentro do site</p>
+            <p>Vídeos hospedados internamente no site acarretam em maior custo de hospedagem e maior uso de dados para rodar o site. </p>
+                   <hr>
+                   <br>
+                   <h1>Hospedando vídeos de forma externa </h1>
+                   <p>Para hospedar, basta ir no site de vídeos da sua preferencia e apertar em compartilhar. Logo após só clicar em incorporar. O site vai liberar um código em HTML para você colar no seu código geral</p>
+        </main>
+       <br>
+       <hr>
+       <main>
+           <h1>Mudar cor de fundo do site</h1>
+            <pre>
+                <code>
+                    body style="background-color:red"
+                </code>
+                <p>Importante criar uma página só para estilos de css</p>
+            </pre>
+       </main>
+       <br>
+       <hr>
+       <main>
+           <h1>Mudar cor da letra</h1>
+           <pre>
+            <code>
+                h1 style="color"red
+            </code>
+            <p>importante colocar em uma página só de css</p>
+           </pre>
+       </main>
+       <br>
+       <hr>
+       <main>
+           <h1><mark>importante</mark></h1>
+           <p>Crie uma página só de css com link, indexe o link em cada página do seu site, assim você muda as configurações do site inteiro e não só de uma página por vez.</p>
+       </main>
+       <br>
+       <hr>
+       <main>
+           <h1>Página só para CSS</h1>
+           <pre>
+            <h2>Coloque esse abaixo de title</h2>
+            <p>link rel="stylesheet"href="style.css"</p>
+            <h2>coloque isso na página de css</h2>
+            <code>
+                ex:
+                @charset "UTF-8";
+           
+           
+           
+            body {
+                    background-color: lightskyblue;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 20px;
+                }
+                h1 {
+                    color: rgb(27, 201, 149);
+                    background-color: rgb(2, 48, 4);
+                    text-decoration: underline;
+                }
+                h2 {
+                    color: blueviolet;
+                }
+                p {
+                    text-align: justify;
+                }
+            </code>
+            <h2>Para mexer em Todos os h1 do site[Também serve para h2 p h3 e por aí vai]</h2>
+            <code>
+                h1{
+                    deposite aqui a regra ou cor ou marcação
+                }
+            </code>
+           </pre>
+       </main>
+       <br>
+       <hr>
+       <main>
+           <h1>Degradê no fundo do site </h1>
+           <p>Importante fazer isso na aba de CSS</p>
+           <pre>
+            <code>
+                abaixo de title
+                *{
+                    height=100%
+                }
+                body{
+                    background-image:linear-gradiente(to --------, blue,red)
+                }
+                                                         top: De ima para baixo
+                                                         right:esquerda para direita
+                                                         left:da direita para esquerda
+                                                         bottom
+                    pode colocar quantas ores quiser dentro do parentese
+            </code>
+           </pre>
+       </main>
+       <br>
+       <hr>
+       <main>
+           <h1>Alguns textos importantes dentro de style</h1>
+           
+           <pre>
+            <p>text-align:center => centralizar texto</p>
+            <p>text-align:left=> alinhado a esquerda</p>
+            <p>text-align:right=> alinhado a direita</p>
+           </pre>
+           <p>text-ident: 30px=> parágrafo</p>
+           
+           <p>border-radius:20px tirar a borda</p>
+           <p>text-shadow:10px 10px 20px cor</p>
+       </main>
+       <hr>
+       <br>
+       <main>
+           <h1>Colocando fonts externas</h1>
+           <h3>Baixe ou import em css a font que vc quer</h3>
+           
+           <pre>
+            <code>
+                body{
+                    font-family:nome do import
+                }
+                h1{
+                    font-family:nome do import
+                }
+           
+            </code>
+           </pre>
+            <h2>Fonte baixada</h2>
+            <pre>
+            <code>
+                 style>
+                 @font-face{
+                    font-family 'nome da font baixada'
+                    scr: URL ("love larry.otf") format('opentype')
+                    se for ttf então            format('trutype')
+                 }
+            </code>
+            </pre>
+       </main>
+        <hr>
+        <br>
+        <main>
+            <h1>Usando id e class</h1>
+            <p>Basicamente o id e o class servem para você criar configurações de estilo específios. Exemplo quando vc quer mudar um h1 especíco mas na página de css você já criou uma config para todos os h1 então você cria um id ou class para mudar esses selecionados. A diferença do id para o class é que o lass vc pode usar mais de uma vez</p>
+            <h2>Na parte de Css</h2>
+                   
+                   <pre>
+            <code>
+                body{
+                    #1principal(esse nome principal é só exemplo, coloque o que quiser){
+                        text-align:white
+                        color:white
+                    }
+                }
+            </code>
+                   </pre>
+        </main>
+       <hr>
+       <br>
+       <main>
+           <h1>Pseudo classes</h1>
+           <pre>
+           
+                <p>Importante lembrar</p>
+                <p>           # = id
+                   . = class
+                   : = Pseudo class
+                   ::= pseudo-elemnet
+                   > = children (dentro da pseudo class)
+                </p>
+           
+           </pre>
+           
+           <h2>Quando você escreve</h2>
+           <p>Pseudo classes se relacionam ao estado do elemento</p>
+           <pre>
+            <code>
+                div> 01  /div>
+                div> 02  /div>
+                div> 03  /div>
+            </code>
+           </pre>
+           <p>Aparece isso</p>
+           
+           <div>01</div>
+           <div>02</div>
+           <div>03</div>
+           
+           <p>Tem como dar estilo a tudo isso, deixar em formato de caixa, etc. Basta criar um style na parte de css ou embaixo de title </p>
+           <p><mark>Div: hover</mark> => serve para quando vc passar o mouse encima de certa palavra ou frase acontece algo, seja mudar de cor, mostrar palavra escondida, enfim</p>
+       </main>
+       <br>
+       <hr>
+       <main>
+           <h1>Como mostrar texto escondido dentro de palavra ou frase</h1>
+           <pre>
+            <code>
+                style>
+                    div > p {
+                        display : none
+                    }
+                    div hover > p {
+                        display block
+                        color : red
+                        background-color red
+                    }
+                /style>
+                body>
+                    div>
+                    passe o mouse aqui
+                    p> texto escondido /p>
+                    /div>
+            </code>
+       </main>
+       </pre>
+       <br>
+       <hr>
+       <main>
+           <h1>Outros peseudo classes </h1>
+           <pre>
+            <code>
+                <p>
+                    a: visited {          site já visitado fica vermelho
+                        color : red
+                    }
+                </p>
+                <p>
+                    a: active{            quando clica no link ele fica amarelo
+                        color yellow
+                    }
+                </p>
+                <p>a:: before {
+                    content : '=>'
+                }
+                a:: after {
+                    content '<='
+                }
+                o link aparece assim:    =>link<=
+                </p>
+            </code>
+           </pre>
+       </main>
+       <hr>
+       <br>
+       <main>
+           
+               <h1>Modelos de caixa</h1>
+               <br>
+               <h2 id="principal">olá,mundo</h2>
+               
+               <p>aqua : border</p>
+               <p>cinza : padding distância da palavra com a borda</p>
+               
+               <h2>Existe dois tipos de caixa</h2>
+               <br>
+               
+               <pre>
+                box-level                            inline-level
+                pula para a linha de baixo           não pula linha para criar
+                para criar outro box
+                      
+                      </pre>
+                      <br>
+                      
+                      <h2>Exemplo de box-level</h2>
+                      <pre>
+                       <ul>
+                div
+                h1 até h6
+                p
+                main
+                header
+                nav
+                article
+                aside
+                footer
+                form
+                video
+                       </ul>
+                      </pre>
+                      <h2>Exemplos de unline level</h2>
+                      <pre>
+                       <ul>
+                span
+                a
+                code
+                small
+                strong
+                em
+                sup e sub
+                label
+                button
+                input
+                select
+                       </ul>
+                      </pre>
+                      <h2>Para se guiar melhor</h2>
+                      <p>Quando for configura-las é o mesmo nome </p>
+                      <img width="600" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxmodell-detail.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" alt="">
+                      <p>Tem tbm o outline que não aparece nessa imagem mas é como se fosse uma linha dps da margem</p>
+                      <br>
+                      
+                      <h2>Para simplificar na hora der mexer com essa caixa</h2>
+                      
+                      <p>border: tamanho style cor</p>
+                      <p>padding: toppx rightpx bottompx leftpx se (se colocar só um valor ent vai ser o valor para tods os lados) </p>
+                      <p>margin: toppx rightpx bottompx leftpx se (se colocar só um valor ent vai ser o valor para tods os lados)</p>
+                      <p>outline: largurapx estilo cor </p>
+           </main>
+
+       <br>
+       <hr>
+
+       <main>
+           <h1>tags groups</h1>
+           <p>São tags semânticas ou seja não servem para fazer algo ativamente </p>
+           <pre>
+            nav: navegação (normalmente se colocam links dentro deles )
+            header : (cabeçalho, começo do site)
+            main : conteúdo principal
+            setion id="nome" : seção
+            article : artigo
+            aside : diz quem escreve o artigo e vai dentro do artile
+            footer : final do site (coloca quem escreveu o site)
+           
+            todos eses podem estar dentro um dos outros (use sua iamginação)
+           </pre>
+           
+       </main>
+            <h1><a href="index.html">voltar</a></h1>
+       </body>
+
+</html>

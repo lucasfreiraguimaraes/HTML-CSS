@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em html5</title>
+    <style>
+        body{
+            background-image: linear-gradient(to top,#cfa89e,rgb(221, 131, 109));
+
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+    <h1>imagens diâmicas </h1>
+    <p>Tente abir este site em vários dispositivos ou diminua o tamanho do navegador </p>
+    <picture>
+        <source media="(max-width: 750px)" srcset="imagens/imagem-p.png" type="image/png">
+
+        <source media="(max-width: 1050px)" srcset="imagens/imagem-m.png" type="image/png">
+
+        <img src="imagens/imagem-g.png" alt="imagem fleíxivel">
+
+    </picture>
+    <br>
+    <audio autoplay controls>
+        <source src="audio/musica.mp3" type="audio/mpeg">
+        <source src="audio/musica.ogg" type="audio/ogg">
+        <source src="audio/musica.wav" type="audio/wav">
+        <p>infelizmnte seu navegador não consegue reproduzir audio</p>
+    </audio>
+    <br>
+    <hr>
+    <h1>Hospedando vídeos de forma interna </h>
+        <br>
+        <video controls src="videos/13197969 360 640 60Fps(1).mp4" width="200"></video>
+        <hr>
+
+    <h1>Hospedando vídeos de forma externa</h1>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/XrqSF2OOz_M?si=hvSouqQFwy7XZBKE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<hr>
+<br>
+
+
+
+<h1><a href="pg2.html">pg2</a></h1>
+
+
+</body>
+</html>
