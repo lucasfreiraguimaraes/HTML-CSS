@@ -41,6 +41,25 @@ body{
     height: 100%;
  }
 
+ nav > h1 > a {
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    padding:0px 10px ;
+    transition-duration: 0.4;
+    color: black;
+
+
+ }
+
+ nav > h1 > a:hover{
+    background-color: rgba(38, 17, 112, 0.479);
+
+
+ }
+
+ 
+
  
     
 }

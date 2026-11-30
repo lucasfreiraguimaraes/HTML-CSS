@@ -27,6 +27,14 @@
 </head>
 <body>
    <main>
+
+   
+        <nav>
+            <h1><a href="index.html">Voltar</a></h1>
+        </nav>
+   
+
+
        <h1>Tags em HTML</h1>
        <h2>Repositório de tags</h2>
         <ul>
@@ -438,14 +446,109 @@
             main : conteúdo principal
             setion id="nome" : seção
             article : artigo
-            aside : diz quem escreve o artigo e vai dentro do artile
+            aside : diz quem escreve o artigo e vai dentro do article
             footer : final do site (coloca quem escreveu o site)
            
             todos eses podem estar dentro um dos outros (use sua iamginação)
            </pre>
-           
-       </main>
-            <h1><a href="index.html">voltar</a></h1>
+      </main>
+      <br>
+      <hr>
+      <main>
+        <h1>Configurando caixas </h1>
+        <pre>Box-shadow: deslocamento horizontal, vertical, espalhamneto e cor da sombra</pre>
+        <br>
+        <p><b>Se quiser sombra na parte de dentro da caixa (dá profundidade) só digitar inset antes do deslocamento</b></p>
+      </main>
+      <br>
+      <hr>
+      <main>
+        <h1>Texto que se adpta á telas de acordo com o tamanho</h1>
+        <pre>
+            min-width: 260px
+            max-width: 800px
+            margin: auto
+        </pre>
+        <p><b>Interessante colocar esta parte na area de css e de preferência dentro de uma das tag groups</b></p>
+      </main>
+      <br>
+      <hr>
+      <main>
+        <h1>Colocando imagem de fundo no site</h1>
+        <pre>
+            background-image: url('nome da pasta da imagem/ nome da imagem')
+
+        </pre>
+         <p><b>Se a imagem for pequena demais, a mesma ficará se repetindo, porem existem atributos que evitam isso (Elas serão apresentadas um pouco mais abaixo)</b></p>
+        <p><b>As vezes também é legal colocar um background-color: black antes do image para a pessoa poder ir usando o site enquanto a imagem carrega</b></p>
+      </main>
+      <main>
+        <h1>Configuração da imagem de fundo</h1>
+
+            <h2>backgroud-repeat:</h2> 
+            <ul>
+               
+                    repeat; :  repete a imagem inúmeras vezes até o fim do site
+            </ul>
+
+            <ul>
+                no-repeat; : a imagem aparece uma vez
+            </ul>
+
+            <ul>
+                repeat-x; : repete a imagem quantas vezes forem necessárias na linha horizontal até o fim do site 
+            </ul>
+
+            <ul>
+                repeat-y; : repete a imagem quantas vezes forem necessárias na linha vertical até o fim do site
+            </ul>
+            <br>
+
+            <h2>backgroud-position:</h2>
+            <p><b>Ancoragem não é onde a imagem ficará posicionada no site e sim dentro do espaço permitido qual será a parte da imagem que será usada </b></p>
+            <ul>
+                left top: a ancoragem será do lado esquerdo superior
+            </ul>
+
+            <ul>
+                left bottom: a ancoragem será do lado esquerdo inferior 
+            </ul>
+
+            <ul>
+                right top: a ancoragem será do lado direito superior  
+            </ul>
+
+            <ul>
+                right bottom:  a ancoragem será do lado direito inferior 
+            </ul>
+
+            <ul>
+                center center: a ancoragem vem do centro
+            </ul>
+            <br>
+            <h2>background-attachment:</h2>
+            <ul>
+                fixed; : quando voc~e usa o scroll do mouse a imagem desce junto
+            </ul>
+            <ul>
+                fixed; : apenas as letras descem, a imagem continua fixada 
+            </ul>
+            <br>
+            <p><b>backgroud-size: cover; : preenche o site inteiro e se "adapta"</b></p>
+            <br>
+            <h2>Resumindo todos os backgrouds</h2>
+
+            <p><b>background: color image position repeat [size] attachment </b></p>
+
+            <p><b>O size as vezes não funiona dependendo do navegador</b></p>
+      </main>
+
+    
+
+            <nav>
+                <h1><a href="index.html">Voltar</a></h1>
+            </nav>
+
        </body>
 
 </html>
