@@ -79,11 +79,11 @@
             <pre>
                 <code>
                     <br>
-                    abre picture
-                         source media="(max-width: 750px)" srcset="imagens/imagem-p.png" type="image/png">
-                         source media="(max-width: 1050px)" srcset="imagens/imagem-m.png" type="image/png">
-                         img src="imagens/imagem-g.png" alt="imagem fleíxivel">
-                    fecha picture
+                   &ltpicture>
+                         &ltsource media="(max-width: 750px)" srcset="imagens/imagem-p.png" type="image/png">
+                         &ltsource media="(max-width: 1050px)" srcset="imagens/imagem-m.png" type="image/png">
+                         &ltimg src="imagens/imagem-g.png" alt="imagem fleíxivel">
+                    &lt/picture>
                 </code>
             </pre>
             <p>A ordem importa ou seja comece o código pela imagem menor e no final coloque a maior assim o site se adapta ao tamanho da aba. </p>
@@ -96,7 +96,7 @@
                    
                    <pre>
             <code>
-            audio src="audio/musica.mp3" controls autoplay /audio
+            &ltaudio src="audio/musica.mp3" controls autoplay &lt/audio>
             </code>
                    </pre>
                    
@@ -104,12 +104,12 @@
                    
                    <pre>
             <code>
-            abre audio preload="metadata" autoplay controls
-                    source src="audio/musica.mp3" type="audio/mpeg"
-                    source src="audio/musica.ogg" type="audio/ogg"
-                    source src="audio/musica.wav" type="audio/wav"
-                p seu navegador não é capaz de reproduzir audio
-            fecha audio
+           &ltaudio preload="metadata" autoplay controls
+                    &ltsource src="audio/musica.mp3" type="audio/mpeg>
+                    &ltsource src="audio/musica.ogg" type="audio/ogg>
+                    &ltsource src="audio/musica.wav" type="audio/wav>
+                &ltp> seu navegador não é capaz de reproduzir audio &lt/p>
+            &lt/audio>
             </code>
                    </pre>
                    <p>Muito importante sempre tentar usar o mp3 pois é o mais utilizado enqunto o wav é o maisn pesado o que pode gerar dificuldae de carregar o site </p>
@@ -267,7 +267,7 @@
         <br>
         <main>
             <h1>Usando id e class</h1>
-            <p>Basicamente o id e o class servem para você criar configurações de estilo específios. Exemplo quando vc quer mudar um h1 especíco mas na página de css você já criou uma config para todos os h1 então você cria um id ou class para mudar esses selecionados. A diferença do id para o class é que o lass vc pode usar mais de uma vez</p>
+            <p>Basicamente o id e o class servem para você criar configurações de estilo específicos. Exemplo quando vc quer mudar um h1 específico mas na página de css você já criou uma config para todos os h1 então você cria um id ou class para mudar esses selecionados. A diferença do id para o class é que o lass vc pode usar mais de uma vez</p>
             <h2>Na parte de Css</h2>
                    
                    <pre>
@@ -301,9 +301,9 @@
            <p>Pseudo classes se relacionam ao estado do elemento</p>
            <pre>
             <code>
-                div> 01  /div>
-                div> 02  /div>
-                div> 03  /div>
+                &ltdiv> 01  /div>
+                &ltdiv> 02  /div>
+                &ltdiv> 03  /div>
             </code>
            </pre>
            <p>Aparece isso</p>
@@ -321,7 +321,7 @@
            <h1>Como mostrar texto escondido dentro de palavra ou frase</h1>
            <pre>
             <code>
-                style>
+                &ltstyle>
                     div > p {
                         display : none
                     }
@@ -330,12 +330,12 @@
                         color : red
                         background-color red
                     }
-                /style>
+                &lt/style>
                 body>
                     div>
                     passe o mouse aqui
-                    p> texto escondido /p>
-                    /div>
+                    &ltp> texto escondido /p>
+                    &lt/div>
             </code>
        </main>
        </pre>
@@ -555,28 +555,28 @@
          <h2>Como fazer?</h2>
          <h2>HTML</h2>
          <pre>
-            table>
-                thead> cabeçalho da tabela
-                    tr> 
-                        th> estado th>
-                        th> população th> 
-                    tr>
-                thead> 
+            &lttable>
+                &ltthead> cabeçalho da tabela
+                    &lttr> 
+                        &ltth> estado &lt/th>
+                        &ltth> população &lt/th> 
+                    &lttr>
+                &lt/thead> 
 
-                tbody> corpo da tabela
-                    tr> 
-                        td> São Paulo td>
-                        td> 45 919 049 td> 
-                    tr>
-                tbody> 
+                &lttbody> corpo da tabela
+                    &lttr> 
+                        &lttd> São Paulo &lt/td>
+                        &lttd> 45 919 049 &lt/td> 
+                    &lt/tr>
+                &lttbody> 
 
-                tfoot> 
-                    tr scope="row"> 
-                        th> total de habitantes th> 
-                        td> 000000 td> 
-                    tr> 
-                tfoot> 
-            table>
+                &lttfoot> 
+                    &lttr scope="row"> 
+                        &ltth> total de habitantes &lt/th> 
+                        &lttd> 000000 &lt/td> 
+                    &lt/tr> 
+                &lt/tfoot> 
+            &lt/table>
 
           
          </pre>
@@ -620,7 +620,7 @@
             Como deixar o iframe seguro
         </h2>
             <pre>
-                iframe> src"nome da pasta" sanbox="sandbox" referrerpolicy= "no-referrer" iframe>
+                &ltiframe> src"nome da pasta" sanbox="sandbox" referrerpolicy= "no-referrer" &lt/iframe>
 
                 não captura dados caso seja usado por outra página
             
@@ -658,24 +658,78 @@
         <pre>
             
             
-        h1 Cadastro /h1>
-        form action="cadastro.php" autocomplete="off"
-        p>
+        h1 Cadastro &lt/h1>
+        &ltform action="cadastro.php" autocomplete="off"
+        &ltp>
             label for="inome">Nome:</label>
             input type="text" name="nome" id="inome">
-        /p>
+        &lt/p>
     
-        p>
+        &ltp>
             label for="isobrenome">Sobrenome:</label>
             input type="text" name="sobrenome" id="isobrenome">
-        /p>
+        &lt/p>
     
-         p>
+        &lt p>
              input type="submit" value="Enviar">
-        /p>
-    /form
+        &lt/p>
+    &lt/form>
         </pre>
+        <h2>
+            Como deixar o formulário mais seguro
+        </h2><br>
+        <p>
+           => Após o "cadastro.php" escreva method="post", assim as informações preenchidas pelo usuário não apareerá na URL do site.
+        </p>
+        <p>
+           => Existem 2 parâmetros o get (usado para buscas e pesquisas) e o post(usado para informações pessoais).
+        </p><br>
+        <h2>
+            Alguns parâmetros para deixar o formulário mais "fácil" de usar para o usuário
+        </h2>
+        <p>
+           => required: usado para tornar o campo de preenchimento obrigatório.
+        </p>
+        <p>
+          =>  minlength="número que você quiser": usado para ter mínimo de caracteres.
+        </p>
+        <p>
+          =>  placeholder="mínimo 8 linhas": usado para deixar uma mensagem dentro da caixa de preenhimento para o usuário entender que tem que ter pelo menos 8 caracteres.
+        </p>
+        <h2>
+          Inputs importantes  
+        </h2>
+        <p>
+            radio: campo de marcação mas se olocar o mesmo id em todos as opções, só 1 será considerada.
+        </p>
+        <p>
+            cheakbox:pode marcar mais de 1.
+        </p>
+        <p>
+            text: campo de texto.
+        </p>
+        <p>
+            date: campo de data. 
+        </p>
+        <p>
+            tel: campo de telefone/contato.
+        </p>
+        <p>
+            color: campo de seleção de cores.
+        </p>
+        <p>
+            range: campo de dados vom barra de volume.
+        </p>
+        <form action="range">
+            <p>
+                <input type="range" name="range" id="irenge">
+            </p>
+        </form>
+        <p>
+            file: campo para envio de arquivos.
+        </p>
       </main>
+      
 
     
 
