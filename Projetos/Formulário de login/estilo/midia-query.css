@@ -24,9 +24,36 @@ section#login > div#formulario{
     width: 70%;
 }
 
+form > input[type=submit] {
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: lightblue;
+    color:black;
+    border: none;
+    border-radius: 5px;
+   cursor: pointer;
+   border:1px solid rgb(50, 178, 221) ;
+   box-shadow: 1px 1px 1px black;
+   margin-top: 30px;
+}
+
+form > div.campo{
+
+   width: 100%;
+   height: 40px;
+
+}
+
+div#formulario > p{
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    
 }
 
 
+}
     
 @media screen and (min-width:992px){
     body {
@@ -54,5 +81,20 @@ section#login > div#formulario{
      }
      div#formulario > p{
         font-size: 1.2em;
+        padding-bottom: 10px;
      }
+    form > input[type=submit] {
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: lightblue;
+    color:black;
+    border: none;
+    border-radius: 5px;
+   cursor: pointer;
+   border:1px solid rgb(50, 178, 221) ;
+   box-shadow: 1px 1px 1px black;
+   margin-top: 20px;
+}
 }
